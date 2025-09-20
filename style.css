@@ -1,0 +1,234 @@
+/* =================== LOGIN PAGE =================== */
+.login-page {
+  background: url('bg.jpg') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  border-radius: 15px;
+  animation: fadeIn 1s ease;
+  padding: 2rem;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.login-btn {
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,123,255,0.5);
+}
+
+/* =================== CARDS & GALLERY =================== */
+.hover-img {
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.hover-img img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+.hover-img:hover img {
+  transform: scale(1.1);
+  filter: brightness(80%);
+}
+
+.card img {
+  transition: transform 0.4s, filter 0.4s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+  filter: brightness(85%);
+}
+
+.card .btn {
+  transition: all 0.3s;
+}
+
+.card .btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.add-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(40,167,69,0.4);
+}
+
+/* Hover effect للكروت */
+.hover-effect {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-effect:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* =================== CART SIDEBAR =================== */
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.2);
+  transition: right 0.3s ease;
+  z-index: 1050;
+  overflow-y: auto;
+}
+
+.cart-sidebar.open {
+  right: 0;
+}
+
+/* =================== FOOTER =================== */
+footer {
+  text-align: left;
+  background: #222;
+  color: #fff;
+  font-size: 0.95rem;
+  padding-top: 3rem;
+  padding-bottom: 2rem;
+}
+
+footer h5 {
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+footer p, footer li {
+  color: #ccc;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+footer a {
+  color: #f8f9fa;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+footer hr { opacity: 0.3; }
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.social-icons .social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #555;
+  color: #fff;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.social-icons .social-link:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* =================== NAVBAR =================== */
+.navbar-nav .nav-link {
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+  transform: scale(1.05);
+}
+
+/* Navbar brand animation */
+.animated-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: inline-block;
+  background: linear-gradient(90deg, #ff0000, #ff9900, #00ff00, #00ccff, #ff00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: animateColors 5s linear infinite;
+  cursor: default;
+}
+
+@keyframes animateColors {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.navbar-nav .nav-link {
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #0d6efd;
+  text-decoration: underline;
+}
+
+/* =================== BUTTON COLORS =================== */
+.btn-color-0 { background-color: #1abc9c; border-color: #16a085; }
+.btn-color-1 { background-color: #e74c3c; border-color: #c0392b; }
+.btn-color-2 { background-color: #3498db; border-color: #2980b9; }
+.btn-color-3 { background-color: #f39c12; border-color: #d35400; }
+.btn-color-4 { background-color: #9b59b6; border-color: #8e44ad; }
+.btn-color-5 { background-color: #e67e22; border-color: #d35400; }
+.btn-color-6 { background-color: #2ecc71; border-color: #27ae60; }
+.btn-color-7 { background-color: #34495e; border-color: #2c3e50; }
+.btn-color-8 { background-color: #c0392b; border-color: #922b21; }
+.btn-color-9 { background-color: #16a085; border-color: #138d75; }
+
+.btn-color-0:hover,
+.btn-color-1:hover,
+.btn-color-2:hover,
+.btn-color-3:hover,
+.btn-color-4:hover,
+.btn-color-5:hover,
+.btn-color-6:hover,
+.btn-color-7:hover,
+.btn-color-8:hover,
+.btn-color-9:hover {
+  filter: brightness(1.2);
+  transition: all 0.3s ease;
+}
+
+/* =================== ANIMATIONS =================== */
+@keyframes fadeIn {
+  from { opacity:0; transform:translateY(-20px);}
+  to { opacity:1; transform:translateY(0);}
+}
+
+/* =================== FORMS =================== */
+form input, form button { border-radius: 8px; }
+form button:hover { cursor: pointer; }
+
+/* =================== RESPONSIVE =================== */
+@media(max-width:768px){
+  .hover-img img{ height:150px; }
+  footer .row>div { text-align:center; margin-bottom:20px; }
+  .social-link img { margin:0 5px; }
+}
